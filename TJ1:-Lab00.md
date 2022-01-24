@@ -20,3 +20,5 @@ This lab focuses mainly on setting up the domain david.local as well as joining 
 ## Problems and Solutions
 
 I had little issue until it came to the mgmt commands. I was unable to figure out how to properly enumerate the PTR records although I had no issue with the A Records. I have tried many commands to get this but will have to check in class and update this log with the correct method.
+
+update: -ZoneName 5.0.10.in-addr.arpa
