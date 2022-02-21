@@ -18,7 +18,7 @@ This lab was working with Git and Cloning, Pushing, and Pulling, a Git Repo. It 
 * Pull the Repo
 * Create a new user and give it the key and permissions to SSH without a password
    * Script Syntax 
-`#secure-ssh.sh
+` #secure-ssh.sh
 #author dthomsen116
 
 
@@ -34,7 +34,7 @@ sudo chown -R $1:$1 /home/$1/.ssh
 
 #removes roots ability to ssh in on Centos
 #sudo sed -i "s/PermitRootLogin yes/PermitRootLogin no" /etc/ssh/sshd_config
-#sudo systemctl restart ssh sshd`
+#sudo systemctl restart ssh sshd `
    
 
 
