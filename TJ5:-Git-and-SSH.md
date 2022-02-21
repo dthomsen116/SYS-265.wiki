@@ -18,7 +18,8 @@ This lab was working with Git and Cloning, Pushing, and Pulling, a Git Repo. It 
 * Pull the Repo
 * Create a new user and give it the key and permissions to SSH without a password
    * Script Syntax 
-`` #secure-ssh.sh
+```
+#secure-ssh.sh
 #author dthomsen116
 
 
@@ -34,7 +35,10 @@ sudo chown -R $1:$1 /home/$1/.ssh
 
 #removes roots ability to ssh in on Centos
 #sudo sed -i "s/PermitRootLogin yes/PermitRootLogin no" /etc/ssh/sshd_config
-#sudo systemctl restart ssh sshd ``
+#sudo systemctl restart ssh sshd
+```
+
+
    
 
 
@@ -43,10 +47,14 @@ sudo chown -R $1:$1 /home/$1/.ssh
 
 ## Important Key Words/Commands:
 
-* [Docker Commands](https://towardsdatascience.com/12-essential-docker-commands-you-should-know-c2d5a7751bb5)
+* [Git Commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
 
 ## Problems and Solutions
 
-As always, Syntax was a big problem and caused my config file to not work properly for a few hours. The solution (as much as I hate to admit) was literally to just copy and paste it from the example that was given.
+I had many issues with many parts of this lab.
 
-Another issue was working around the differences between Ubuntu and Centos. While these are very similar OSes, there are very slight differences (yum->apt) that had thrown me off. Overall though I enjoyed working with a new Machine and New OS.
+First, I was working to clone my Git and didn't realize I needed my PAT. This was an issue also because I wasn't able to verify without an SSH because there is no Copy Paste.
+
+Secondly, My docker machine bricked and now just shows a blank screen and is stuck in a boot loop. This had not caused too much issue, just had to ssh in order to use the machine. 
+
+The main issue I was unable to SSH without a password. The solution I had found was that the private key on Web01 was in the wrong directory and after a simple copy paste, my two day long error was solved. 
